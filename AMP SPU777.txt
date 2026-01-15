@@ -1,0 +1,118 @@
+
+
+
+
+
+
+<!doctype html>
+<html amp lang="id">
+   <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1">
+      <script async src="https://cdn.ampproject.org/v0.js"></script>
+      <style amp-boilerplate>
+         body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}
+         @-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}
+      </style>
+      <noscript>
+         <style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style>
+      </noscript>
+      <link rel="shortcut icon" href="https://imgstorebumbum.xyz/gaul4d/SPU777.jpg" type="image/x-icon">
+      <link rel="canonical" href="GANTI LINK">
+      <title>SPU777 X SITUS PASTI UNTUNG GRUP RESMI SLOT777 dan GRUP RESMI SLOT77</title>
+      <meta name="description" content="SPU777 Slot Gacor 777 ? Namanya aja SPU ( Situs Pasti Untung ) Dimana Lagi Bisa Cari Akun Bisa Kasih RTP Tinggi, Pragmatic Slot77 dan PG SLOT 777">
+      <style amp-custom>
+         * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+         }
+         body {
+            font-family: 'Noto Sans', Arial, sans-serif;
+            background: linear-gradient(45deg, #ff7e5f, #feb47b);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            padding: 20px;
+         }
+         h1 {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+         }
+         .atasbox {
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            width: 100%;
+            max-width: 350px;
+         }
+         .imghero {
+            width: 100%;
+            height: auto;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            animation: imageEffect 3s ease-in-out infinite;
+         }
+         @keyframes imageEffect {
+            0% {
+               transform: scale(1);
+               box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            }
+            50% {
+               transform: scale(1.1);
+               box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+            }
+            100% {
+               transform: scale(1);
+               box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            }
+         }
+         .ataslink a {
+            display: block;
+            padding: 15px 0;
+            margin: 10px 0;
+            background-color: #3498db;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+         }
+         .ataslink a:hover {
+            background-color: #2980b9;
+            transform: scale(1.05);
+         }
+         @media (max-width: 600px) {
+            h1 {
+               font-size: 2rem;
+            }
+            .atasbox {
+               padding: 20px;
+            }
+            .ataslink a {
+               padding: 12px 0;
+               font-size: 1rem;
+            }
+         }
+      </style>
+   </head>
+   <body>
+      <div class="atasbox">
+         <h1>SPU777 X SITUS PASTI UNTUNG GRUP RESMI SLOT777 dan GRUP RESMI SLOT77</h1>
+         <amp-img class="imghero" height="250" width="300" alt="Bangsajp" src="https://imgstorebumbum.xyz/gaul4d/Newbanner7777.jpg"></amp-img>
+         <div class="ataslink">
+            <a href="https://t.ly/loginspu7777">MASUK</a>
+            <a href="https://t.ly/daftarspu777" target="_blank" rel="noopener noreferrer nofollow">DAFTAR</a>
+         </div>
+      </div>
+   </body>
+</html>
